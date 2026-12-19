@@ -6,19 +6,27 @@ Run as many accounts as your PC can handle.
 
 **Not affiliated with or endorsed by Jagex.**
 
-## Get it
+## Install (2 minutes)
 
-1. Go to the **Releases** page of this project and download **FlawlessOSRSLauncher.exe**.
-2. Run it. The first run installs itself for your Windows user and puts an icon on your desktop
-   and in the Start menu. There is no installer to click through. If a newer version is already
-   installed, the app just runs from where it is.
-3. You need Windows 10 or 11 (64-bit), RuneLite, and Microsoft Edge WebView2 Runtime (already on
-   most PCs). The app does not ask for administrator rights.
+1. **[Download FlawlessOSRSLauncher.exe](https://github.com/flawlessRS/flawless-osrs-launcher/releases/latest/download/FlawlessOSRSLauncher.exe)**
+2. Double-click it.
+   - If Windows says *"Windows protected your PC"*, click **More info**, then **Run anyway**.
+     (This shows because the app is new and not signed. It is safe if you downloaded it from this page.)
+3. That's it. It installs itself and puts a **Flawless OSRS Launcher** icon on your desktop.
+   Use that icon from now on. You can delete the file you downloaded.
 
-This build is not code-signed, so Windows may show a warning. Only run it if you downloaded it
-from the Releases page of this project.
+You need Windows 10 or 11 and RuneLite installed. No admin rights needed.
 
-## Use it
+## How to use it
+
+1. Open **Flawless OSRS Launcher** from your desktop.
+2. Click **Add account**. Jagex's own sign-in page opens. Sign in like normal.
+3. Tick the characters you want, then click **Add**.
+4. Click a character, then click **Play**. RuneLite opens already logged in.
+
+Repeat step 2 for each of your accounts. Then just pick a character and press Play any time.
+
+## All the buttons
 
 - **Add account**: sign in on the official Jagex page that opens inside the app. If the account has
   two or more characters, tick the ones you want in your list.
