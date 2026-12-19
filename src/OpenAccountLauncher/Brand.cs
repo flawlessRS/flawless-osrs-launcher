@@ -231,10 +231,11 @@ internal static class Brand
                 DrawPill(g, text, area);
                 break;
             case NotesColumn:
-                TextRenderer.DrawText(g, text, Body(9.5f, FontStyle.Italic), area, InkDim, flags);
+                TextRenderer.DrawText(g, text, Pick(["Bahnschrift Light", "Bahnschrift"], 10f, FontStyle.Regular), area, InkDim, flags);
                 break;
             default:
-                TextRenderer.DrawText(g, text, Body(10f), area, selected ? Color.White : Ink, flags);
+                var rowFont = e.ColumnIndex == 0 ? Display(10.5f) : Pick(["Bahnschrift"], 10f, FontStyle.Regular);
+                TextRenderer.DrawText(g, text, rowFont, area, selected ? Color.White : Ink, flags);
                 break;
         }
     }
@@ -334,7 +335,7 @@ internal static class Brand
             ItemHeight = 30;
             BackColor = Panel;
             ForeColor = Ink;
-            Font = Body(10f);
+            Font = Display(10f);
         }
 
         protected override void OnPaint(PaintEventArgs e)
